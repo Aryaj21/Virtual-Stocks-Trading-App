@@ -29,21 +29,21 @@ class DefaultFirebaseOptions {
   // Web config: Firebase Console → Project Settings → Your apps → Web app → SDK setup and configuration
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBgBmVbGxlGPSdfhJ-G20AOmRr2p3FWehE',
-    appId: '1:598753262290:web:6eb3a8b58e1a13b3d10b0b',
-    messagingSenderId: '598753262290',
-    projectId: 'trade-simx',
-    authDomain: 'trade-simx.firebaseapp.com',
-    storageBucket: 'trade-simx.firebasestorage.app',
-    measurementId: 'G-NCMT528G1J',
+    apiKey: 'YOUR_WEB_API_KEY',
+    appId: 'YOUR_WEB_APP_ID',
+    messagingSenderId: 'YOUR_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
+    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
+    measurementId: 'YOUR_MEASUREMENT_ID',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBo3Epp4PLRg6a-O88rYLWQqQdK43-KJVY',
-    appId: '1:598753262290:android:db497e6177379e78d10b0b',
-    messagingSenderId: '598753262290',
-    projectId: 'trade-simx',
-    storageBucket: 'trade-simx.firebasestorage.app',
+    apiKey: 'YOUR_ANDROID_API_KEY',
+    appId: 'YOUR_ANDROID_APP_ID',
+    messagingSenderId: 'YOUR_SENDER_ID',
+    projectId: 'YOUR_PROJECT_ID',
+    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(

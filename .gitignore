@@ -37,3 +37,6 @@ android/gradle/wrapper/gradle-wrapper.jar
 
 # Stray shell expansion artifacts
 {lib/
+
+lib/firebase_options.dart
+lib/firebase_options.example.dart
