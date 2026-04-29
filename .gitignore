@@ -1,0 +1,39 @@
+# Secrets (NEVER commit these)
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+android/key.properties
+android/*.jks
+android/*.keystore
+
+# Local machine config
+android/local.properties
+
+# Flutter generated/build files
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Android build cache
+android/.gradle/
+android/app/src/main/java/io/flutter/plugins/
+
+# Gradle binary
+android/gradle/wrapper/gradle-wrapper.jar
+
+# Generated Dart files
+*.g.dart
+*.freezed.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Stray shell expansion artifacts
+{lib/
