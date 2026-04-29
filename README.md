@@ -116,3 +116,4 @@ lib/
 *Built with Flutter 3.x · Firebase · Riverpod · Alpha Vantage*
 "# Virtual-Stocks-Trading-App" 
 "# Virtual-Stocks-Trading-App" 
+"# Virtual-Stocks-Trading-App" 
